@@ -70,5 +70,5 @@ grep -r "palabra clave" .
 
 ## Metadatos
 
-- **Última Actualización:** 05/12/2025
+- **Última Actualización:** 08/05/2026
 - **Licencia:** MIT License
